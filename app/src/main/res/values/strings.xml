@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">مصنع التطبيقات</string>
+    <string name="nav_factory">المصنع</string>
+    <string name="nav_my_apps">تطبيقاتي</string>
+    <string name="auth_title">مصنع التطبيقات الذكي</string>
+    <string name="auth_subtitle">اكتب فكرة أي تطبيق بالعربية وسيقوم الذكاء الاصطناعي ببنائه وتشغيله فوراً وحفظه في مكتبتك السحابية.</string>
+    <string name="sign_in_google">تسجيل الدخول عبر Google</string>
+    <string name="sign_out">تسجيل الخروج</string>
+    <string name="factory_headline">اصنع تطبيقك القادم بالذكاء الاصطناعي</string>
+    <string name="factory_prompt_hint">مثال: تطبيق لمتابعة المصاريف اليومية مع ميزانية شهرية ورسوم بيانية...</string>
+    <string name="factory_build_button">ابنِ التطبيق الآن</string>
+    <string name="my_apps_empty_title">مكتبة تطبيقاتك بانتظار إبداعك</string>
+    <string name="my_apps_empty_subtitle">اكتب فكرة في المصنع وسنبني لك أول تطبيق تفاعلي يعمل فوراً!</string>
+    <string name="run_app">تشغيل التطبيق</string>
+    <string name="refine_app">تعديل بالذكاء الاصطناعي</string>
+    <string name="code_and_features">الميزات والكود</string>
+    <string name="delete_app">حذف التطبيق</string>
+    <string name="privacy_policy">سياسة الخصوصية</string>
+    <string name="add_to_wix">إضافة إلى Wix</string>
+    <string name="pro_unlock">تفعيل PRO</string>
+    <string name="pro_active">نسخة PRO مفعّلة</string>
+</resources>

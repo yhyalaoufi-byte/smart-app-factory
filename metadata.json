@@ -1,0 +1,6 @@
+{
+  "name": "مصنع التطبيقات",
+  "description": "تطبيق عربي بالذكاء الاصطناعي لبناء وتشغيل تطبيقات تفاعلية كاملة انطلاقاً من فكرة المستخدم مع قسم تطبيقاتي لحفظها وتشغيلها.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
